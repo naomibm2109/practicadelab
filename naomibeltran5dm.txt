@@ -1,0 +1,2 @@
+Naomi Beltran 5DM
+GitHub es importante porque centraliza el código en la nube, guarda el historial de cambios con Git y facilita el trabajo en equipo en proyectos de software.
